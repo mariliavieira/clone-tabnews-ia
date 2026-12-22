@@ -1,0 +1,19 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 15vw, 10rem);
+  text-transform: uppercase;
+  text-align: center;
+}
